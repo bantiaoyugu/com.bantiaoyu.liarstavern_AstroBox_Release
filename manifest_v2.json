@@ -29,22 +29,27 @@
   "downloads": {
     "xmb9": {
       "version": "1.5.4",
+      "versionCode": 12,
       "file_name": "liarstavern-1.5.4-release.rpk"
     },
     "xmb10": {
       "version": "1.5.4",
+      "versionCode": 12,
       "file_name": "liarstavern-1.5.4-release.rpk"
     },
     "xmb10nfc": {
       "version": "1.5.4",
+      "versionCode": 12,
       "file_name": "liarstavern-1.5.4-release.rpk"
     },
     "xmb11": {
       "version": "1.5.4",
+      "versionCode": 12,
       "file_name": "liarstavern-1.5.4-release.rpk"
     },
     "xmb11nfc": {
       "version": "1.5.4",
+      "versionCode": 12,
       "file_name": "liarstavern-1.5.4-release.rpk"
     }
   },
