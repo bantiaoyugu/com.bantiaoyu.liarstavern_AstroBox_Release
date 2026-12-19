@@ -28,57 +28,57 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.5.8",
-      "versionCode": 16,
-      "file_name": "liarstavern-1.5.8-release.rpk",
+      "version": "1.5.9",
+      "versionCode": 17,
+      "file_name": "liarstavern-1.5.9-release.rpk",
       "updatelogs": [
         {
-          "version": "1.5.8",
-          "content": "1. 修复对局页、结算页真机黑屏问题\n2. 修复结算战绩重复入账问题\n3. 优化页面跳转，防止多次对局后页面栈叠加\n4. 优化三人轮流交接提示，避免重复弹出\n5. 图标回退为 128×128，修复真机图标被放大变形"
+          "version": "1.5.9",
+          "content": "1. 修正左轮规则：6 个弹膛不重置，第 1 枪 1/6，此后概率递增，第 6 枪必中，三人各用各的左轮\n2. 保留 1.5.8 修复：对局页/结算页黑屏、结算重复入账、页面跳转叠栈等问题"
         }
       ]
     },
     "xmb10": {
-      "version": "1.5.8",
-      "versionCode": 16,
-      "file_name": "liarstavern-1.5.8-release.rpk",
+      "version": "1.5.9",
+      "versionCode": 17,
+      "file_name": "liarstavern-1.5.9-release.rpk",
       "updatelogs": [
         {
-          "version": "1.5.8",
-          "content": "1. 修复对局页、结算页真机黑屏问题\n2. 修复结算战绩重复入账问题\n3. 优化页面跳转，防止多次对局后页面栈叠加\n4. 优化三人轮流交接提示，避免重复弹出\n5. 图标回退为 128×128，修复真机图标被放大变形"
+          "version": "1.5.9",
+          "content": "1. 修正左轮规则：6 个弹膛不重置，第 1 枪 1/6，此后概率递增，第 6 枪必中，三人各用各的左轮\n2. 保留 1.5.8 修复：对局页/结算页黑屏、结算重复入账、页面跳转叠栈等问题"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.5.8",
-      "versionCode": 16,
-      "file_name": "liarstavern-1.5.8-release.rpk",
+      "version": "1.5.9",
+      "versionCode": 17,
+      "file_name": "liarstavern-1.5.9-release.rpk",
       "updatelogs": [
         {
-          "version": "1.5.8",
-          "content": "1. 修复对局页、结算页真机黑屏问题\n2. 修复结算战绩重复入账问题\n3. 优化页面跳转，防止多次对局后页面栈叠加\n4. 优化三人轮流交接提示，避免重复弹出\n5. 图标回退为 128×128，修复真机图标被放大变形"
+          "version": "1.5.9",
+          "content": "1. 修正左轮规则：6 个弹膛不重置，第 1 枪 1/6，此后概率递增，第 6 枪必中，三人各用各的左轮\n2. 保留 1.5.8 修复：对局页/结算页黑屏、结算重复入账、页面跳转叠栈等问题"
         }
       ]
     },
     "xmb11": {
-      "version": "1.5.8",
-      "versionCode": 16,
-      "file_name": "liarstavern-1.5.8-release.rpk",
+      "version": "1.5.9",
+      "versionCode": 17,
+      "file_name": "liarstavern-1.5.9-release.rpk",
       "updatelogs": [
         {
-          "version": "1.5.8",
-          "content": "1. 修复对局页、结算页真机黑屏问题\n2. 修复结算战绩重复入账问题\n3. 优化页面跳转，防止多次对局后页面栈叠加\n4. 优化三人轮流交接提示，避免重复弹出\n5. 图标回退为 128×128，修复真机图标被放大变形"
+          "version": "1.5.9",
+          "content": "1. 修正左轮规则：6 个弹膛不重置，第 1 枪 1/6，此后概率递增，第 6 枪必中，三人各用各的左轮\n2. 保留 1.5.8 修复：对局页/结算页黑屏、结算重复入账、页面跳转叠栈等问题"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.5.8",
-      "versionCode": 16,
-      "file_name": "liarstavern-1.5.8-release.rpk",
+      "version": "1.5.9",
+      "versionCode": 17,
+      "file_name": "liarstavern-1.5.9-release.rpk",
       "updatelogs": [
         {
-          "version": "1.5.8",
-          "content": "1. 修复对局页、结算页真机黑屏问题\n2. 修复结算战绩重复入账问题\n3. 优化页面跳转，防止多次对局后页面栈叠加\n4. 优化三人轮流交接提示，避免重复弹出\n5. 图标回退为 128×128，修复真机图标被放大变形"
+          "version": "1.5.9",
+          "content": "1. 修正左轮规则：6 个弹膛不重置，第 1 枪 1/6，此后概率递增，第 6 枪必中，三人各用各的左轮\n2. 保留 1.5.8 修复：对局页/结算页黑屏、结算重复入账、页面跳转叠栈等问题"
         }
       ]
     }
