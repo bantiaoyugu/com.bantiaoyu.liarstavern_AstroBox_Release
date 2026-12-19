@@ -28,29 +28,59 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.5.4",
-      "versionCode": 12,
-      "file_name": "liarstavern-1.5.4-release.rpk"
+      "version": "1.5.6",
+      "versionCode": 14,
+      "file_name": "liarstavern-1.5.6-release.rpk",
+      "updatelogs": [
+        {
+          "version": "1.5.6",
+          "content": "1. 修复关于、规则、反馈页面划不动的问题\n2. 修复对局手牌无法左右滑动的问题\n3. 修复三人轮流交接提示文字被裁切的问题\n4. 优化设置开关点击体验"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.5.4",
-      "versionCode": 12,
-      "file_name": "liarstavern-1.5.4-release.rpk"
+      "version": "1.5.6",
+      "versionCode": 14,
+      "file_name": "liarstavern-1.5.6-release.rpk",
+      "updatelogs": [
+        {
+          "version": "1.5.6",
+          "content": "1. 修复关于、规则、反馈页面划不动的问题\n2. 修复对局手牌无法左右滑动的问题\n3. 修复三人轮流交接提示文字被裁切的问题\n4. 优化设置开关点击体验"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.5.4",
-      "versionCode": 12,
-      "file_name": "liarstavern-1.5.4-release.rpk"
+      "version": "1.5.6",
+      "versionCode": 14,
+      "file_name": "liarstavern-1.5.6-release.rpk",
+      "updatelogs": [
+        {
+          "version": "1.5.6",
+          "content": "1. 修复关于、规则、反馈页面划不动的问题\n2. 修复对局手牌无法左右滑动的问题\n3. 修复三人轮流交接提示文字被裁切的问题\n4. 优化设置开关点击体验"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.5.4",
-      "versionCode": 12,
-      "file_name": "liarstavern-1.5.4-release.rpk"
+      "version": "1.5.6",
+      "versionCode": 14,
+      "file_name": "liarstavern-1.5.6-release.rpk",
+      "updatelogs": [
+        {
+          "version": "1.5.6",
+          "content": "1. 修复关于、规则、反馈页面划不动的问题\n2. 修复对局手牌无法左右滑动的问题\n3. 修复三人轮流交接提示文字被裁切的问题\n4. 优化设置开关点击体验"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.5.4",
-      "versionCode": 12,
-      "file_name": "liarstavern-1.5.4-release.rpk"
+      "version": "1.5.6",
+      "versionCode": 14,
+      "file_name": "liarstavern-1.5.6-release.rpk",
+      "updatelogs": [
+        {
+          "version": "1.5.6",
+          "content": "1. 修复关于、规则、反馈页面划不动的问题\n2. 修复对局手牌无法左右滑动的问题\n3. 修复三人轮流交接提示文字被裁切的问题\n4. 优化设置开关点击体验"
+        }
+      ]
     }
   },
   "ext": {}
