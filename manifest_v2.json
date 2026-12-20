@@ -31,18 +31,7 @@
       }
     ]
   },
-  "links": [
-    {
-      "icon": "github-logo",
-      "title": "GitHub 资源仓库",
-      "url": "https://github.com/bantiaoyugu/com.bantiaoyu.liarstavern_AstroBox_Release"
-    },
-    {
-      "icon": "bug",
-      "title": "问题反馈（GitHub Issues）",
-      "url": "https://github.com/bantiaoyugu/com.bantiaoyu.liarstavern_AstroBox_Release/issues"
-    }
-  ],
+  "links": [],
   "downloads": {
     "xmb9": {
       "version": "1.5.9",
